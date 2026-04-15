@@ -1,2 +1,2 @@
 # homeautomation
-This repo will contain some of my home autopmation projects done by me
+This repo will contain some of my home automation projects done by me
